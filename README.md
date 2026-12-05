@@ -1,5 +1,4 @@
 
-
 ```markdown
 <div align="center">
 
@@ -138,6 +137,7 @@ Proyecto web creativo.
 
 [![Enviar correo](https://img.shields.io/badge/Enviar_mensaje-39FF14?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:jhonaykeljavier29@gmail.com)
 
+---
 
 <div align="center">
 
@@ -145,3 +145,4 @@ Proyecto web creativo.
 
 </div>
 ```
+
