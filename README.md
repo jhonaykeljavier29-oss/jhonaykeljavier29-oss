@@ -1,9 +1,13 @@
+
+
+```markdown
 <div align="center">
 
 # Jhonaykel Javier Peña Reyes
 
 ### 🕹️ Desarrollador de Software y Web
-### 🧪 4 años de experiencia como asistente de laboratorio
+### 🎓 Estudiante de Ingeniería en Computación
+### 🧪 4 años de experiencia en laboratorio óptico
 
 [![Email](https://img.shields.io/badge/Email-jhonaykeljavier29%40gmail.com-39FF14?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhonaykeljavier29@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-jhonaykeljavier29--oss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhonaykeljavier29-oss)
@@ -14,17 +18,28 @@
 
 ## 🎮 Perfil del jugador
 
-Desarrollador con experiencia creando aplicaciones web, móviles y sistemas de gestión. También he trabajado durante **4 años como asistente de laboratorio**, una experiencia que fortaleció mi atención al detalle, organización y responsabilidad.
+Soy desarrollador de software y web, y actualmente estudio **Ingeniería en Computación**. He creado sistemas de ventas, inventario y gestión de empleados y empresas, además de juegos, novelas visuales y una aplicación móvil para monitorear signos vitales.
 
-Me gusta combinar tecnología y creatividad: he desarrollado sistemas para ventas, inventario, gestión de empleados y empresas; juegos y novelas visuales; y una aplicación móvil para monitorear signos vitales.
+También cuento con **4 años de experiencia en un laboratorio óptico**, donde trabajé en distintas áreas de producción y control.
 
 ```text
-Clase: Desarrollador Web y de Software
-Experiencia adicional: Asistente de laboratorio — 4 años
-Misiones: Sistemas de gestión, juegos y aplicaciones
-Estilo de trabajo: Creatividad + lógica + atención al detalle
+Clase: Desarrollador de Software y Web
+Estudios: Ingeniería en Computación — en curso
+Experiencia: 4 años en laboratorio óptico
+Especialidades: Desarrollo, gestión y control de calidad
+Misión: Crear soluciones útiles con código y creatividad
 Estado: Siempre subiendo de nivel
 ```
+
+## 🧪 Experiencia en laboratorio óptico
+
+**4 años de experiencia distribuidos en tres áreas:**
+
+- **Montaje — 2 años:** desempeñé todos los roles del área y adquirí experiencia en sus distintos procesos.
+- **Tallado — 1 año:** enfoque en control de calidad y bloqueo.
+- **Lensometría y marcado — 1 año:** experiencia en medición y marcado de lentes.
+
+Esta experiencia fortaleció mi atención al detalle, organización, responsabilidad y capacidad para seguir procesos de calidad.
 
 ## ⚔️ Arsenal tecnológico
 
@@ -38,7 +53,6 @@ Estado: Siempre subiendo de nivel
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Ren'Py](https://img.shields.io/badge/Ren'Py-FF7F7F?style=for-the-badge)
 
 **Bases de datos**
 
@@ -46,7 +60,13 @@ Estado: Siempre subiendo de nivel
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-## 🧩 Experiencia y proyectos
+**Otras herramientas y áreas**
+
+- Ren’Py para crear novelas visuales.
+- Desarrollo de aplicaciones web y móviles.
+- Sistemas de ventas, inventario y gestión.
+
+## 🧩 Proyectos y experiencia en desarrollo
 
 ### 🏢 Sistemas de gestión
 
@@ -63,10 +83,6 @@ Desarrollé una aplicación móvil para el monitoreo de signos vitales.
 ### 🎮 Juegos y novelas visuales
 
 He programado juegos y creado proyectos de novela visual con Ren’Py.
-
-### 🧪 Experiencia de laboratorio
-
-Trabajé durante **4 años como asistente de laboratorio**, desarrollando experiencia en organización, seguimiento de procedimientos y atención al detalle.
 
 ## 🗺️ Proyectos públicos en GitHub
 
@@ -122,7 +138,6 @@ Proyecto web creativo.
 
 [![Enviar correo](https://img.shields.io/badge/Enviar_mensaje-39FF14?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:jhonaykeljavier29@gmail.com)
 
----
 
 <div align="center">
 
@@ -130,4 +145,3 @@ Proyecto web creativo.
 
 </div>
 ```
-
